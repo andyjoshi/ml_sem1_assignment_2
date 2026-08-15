@@ -24,7 +24,8 @@ This satisfies the assignment minimum of at least 500 instances and at least 12 
 
 Replace this with your GitHub repository link after upload:
 
-https://github.com/andyjoshi/ml_assigment2
+https://github.com/andyjoshi/ml_sem1_assignment_2
+
 
 ## Live Streamlit App Link
 
