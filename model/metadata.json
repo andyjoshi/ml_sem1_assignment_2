@@ -1,0 +1,324 @@
+{
+  "dataset_name": "Heart Disease Dataset",
+  "dataset_source": "Kaggle: johnsmith88/heart-disease-dataset",
+  "problem_type": "Binary classification",
+  "target_column": "target",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "class_names": [
+    "no disease",
+    "heart disease"
+  ],
+  "class_labels": [
+    0,
+    1
+  ],
+  "class_mapping": {
+    "0": "no disease",
+    "1": "heart disease"
+  },
+  "n_features": 13,
+  "n_samples": 1025,
+  "random_state": 42,
+  "train_rows": 820,
+  "test_rows": 205,
+  "test_size_ratio": 0.2,
+  "model_files": {
+    "Logistic Regression": "logistic_regression.joblib",
+    "Decision Tree": "decision_tree.joblib",
+    "KNN": "knn.joblib",
+    "Naive Bayes": "naive_bayes.joblib",
+    "Random Forest (Ensemble)": "random_forest.joblib",
+    "Support Vector Machine": "support_vector_machine.joblib"
+  },
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8097560975609757,
+      "AUC": 0.9298095238095239,
+      "Precision": 0.7619047619047619,
+      "Recall": 0.9142857142857143,
+      "F1": 0.8311688311688312,
+      "MCC": 0.630908308763638
+    },
+    "Decision Tree": {
+      "Accuracy": 0.8926829268292683,
+      "AUC": 0.9524285714285714,
+      "Precision": 0.8878504672897196,
+      "Recall": 0.9047619047619048,
+      "F1": 0.8962264150943396,
+      "MCC": 0.7852856031216667
+    },
+    "KNN": {
+      "Accuracy": 0.8439024390243902,
+      "AUC": 0.9452857142857143,
+      "Precision": 0.8230088495575221,
+      "Recall": 0.8857142857142857,
+      "F1": 0.8532110091743119,
+      "MCC": 0.6891356409459988
+    },
+    "Naive Bayes": {
+      "Accuracy": 0.8292682926829268,
+      "AUC": 0.9042857142857142,
+      "Precision": 0.8070175438596491,
+      "Recall": 0.8761904761904762,
+      "F1": 0.8401826484018264,
+      "MCC": 0.6601634114374199
+    },
+    "Random Forest (Ensemble)": {
+      "Accuracy": 1.0,
+      "AUC": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "MCC": 1.0
+    },
+    "Support Vector Machine": {
+      "Accuracy": 0.9512195121951219,
+      "AUC": 0.980952380952381,
+      "Precision": 0.9357798165137615,
+      "Recall": 0.9714285714285714,
+      "F1": 0.9532710280373832,
+      "MCC": 0.9029778625827699
+    }
+  },
+  "classification_reports": {
+    "Logistic Regression": {
+      "no disease": {
+        "precision": 0.8860759493670886,
+        "recall": 0.7,
+        "f1-score": 0.7821229050279329,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 0.7619047619047619,
+        "recall": 0.9142857142857143,
+        "f1-score": 0.8311688311688312,
+        "support": 105.0
+      },
+      "accuracy": 0.8097560975609757,
+      "macro avg": {
+        "precision": 0.8239903556359252,
+        "recall": 0.8071428571428572,
+        "f1-score": 0.8066458680983821,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8224760728619943,
+        "recall": 0.8097560975609757,
+        "f1-score": 0.807243989148881,
+        "support": 205.0
+      }
+    },
+    "Decision Tree": {
+      "no disease": {
+        "precision": 0.8979591836734694,
+        "recall": 0.88,
+        "f1-score": 0.8888888888888888,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 0.8878504672897196,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.8962264150943396,
+        "support": 105.0
+      },
+      "accuracy": 0.8926829268292683,
+      "macro avg": {
+        "precision": 0.8929048254815946,
+        "recall": 0.8923809523809524,
+        "f1-score": 0.8925576519916143,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8927815484525243,
+        "recall": 0.8926829268292683,
+        "f1-score": 0.89264713401851,
+        "support": 205.0
+      }
+    },
+    "KNN": {
+      "no disease": {
+        "precision": 0.8695652173913043,
+        "recall": 0.8,
+        "f1-score": 0.8333333333333334,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 0.8230088495575221,
+        "recall": 0.8857142857142857,
+        "f1-score": 0.8532110091743119,
+        "support": 105.0
+      },
+      "accuracy": 0.8439024390243902,
+      "macro avg": {
+        "precision": 0.8462870334744133,
+        "recall": 0.8428571428571429,
+        "f1-score": 0.8432721712538227,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8457192728910743,
+        "recall": 0.8439024390243902,
+        "f1-score": 0.8435145819348103,
+        "support": 205.0
+      }
+    },
+    "Naive Bayes": {
+      "no disease": {
+        "precision": 0.8571428571428571,
+        "recall": 0.78,
+        "f1-score": 0.8167539267015707,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 0.8070175438596491,
+        "recall": 0.8761904761904762,
+        "f1-score": 0.8401826484018264,
+        "support": 105.0
+      },
+      "accuracy": 0.8292682926829268,
+      "macro avg": {
+        "precision": 0.8320802005012531,
+        "recall": 0.8280952380952381,
+        "f1-score": 0.8284682875516985,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.8314689161929212,
+        "recall": 0.8292682926829268,
+        "f1-score": 0.8287540036699943,
+        "support": 205.0
+      }
+    },
+    "Random Forest (Ensemble)": {
+      "no disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 105.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 205.0
+      }
+    },
+    "Support Vector Machine": {
+      "no disease": {
+        "precision": 0.96875,
+        "recall": 0.93,
+        "f1-score": 0.9489795918367347,
+        "support": 100.0
+      },
+      "heart disease": {
+        "precision": 0.9357798165137615,
+        "recall": 0.9714285714285714,
+        "f1-score": 0.9532710280373832,
+        "support": 105.0
+      },
+      "accuracy": 0.9512195121951219,
+      "macro avg": {
+        "precision": 0.9522649082568808,
+        "recall": 0.9507142857142857,
+        "f1-score": 0.9511253099370589,
+        "support": 205.0
+      },
+      "weighted avg": {
+        "precision": 0.951862832848512,
+        "recall": 0.9512195121951219,
+        "f1-score": 0.9511776445248717,
+        "support": 205.0
+      }
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        70,
+        30
+      ],
+      [
+        9,
+        96
+      ]
+    ],
+    "Decision Tree": [
+      [
+        88,
+        12
+      ],
+      [
+        10,
+        95
+      ]
+    ],
+    "KNN": [
+      [
+        80,
+        20
+      ],
+      [
+        12,
+        93
+      ]
+    ],
+    "Naive Bayes": [
+      [
+        78,
+        22
+      ],
+      [
+        13,
+        92
+      ]
+    ],
+    "Random Forest (Ensemble)": [
+      [
+        100,
+        0
+      ],
+      [
+        0,
+        105
+      ]
+    ],
+    "Support Vector Machine": [
+      [
+        93,
+        7
+      ],
+      [
+        3,
+        102
+      ]
+    ]
+  },
+  "test_data_file": "test_data.csv"
+}
